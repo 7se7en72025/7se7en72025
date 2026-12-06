@@ -1,9 +1,3 @@
-Hola! I Am Raiyyan <3
-
-<a href="https://chromedino.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./img/dino-dark.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="./img/dino.gif" />
-    <img alt="Animated Chrome dinosaur runner. Click to play!" src="./img/dino.gif" />
-  </picture>
-</a>
+<p align="center">
+  <img src="./img/moonlit-mausoleum.gif" alt="Moonlit Mausoleum, animated halftone art of a domed mausoleum and its reflection under a full moon" width="672" />
+</p>
