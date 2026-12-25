@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./img/moonlit-mausoleum.gif" alt="Moonlit Mausoleum, animated halftone art of a domed mausoleum and its reflection under a full moon" width="672" />
+  <img src="./img/moonlit-mausoleum-christmas.gif" alt="Moonlit Mausoleum, Christmas edition: animated halftone art of a domed mausoleum in falling snow, with string lights, glowing windows, snowy trees and a sleigh crossing the full moon" width="672" />
 </p>
