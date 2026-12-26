@@ -1,0 +1,54 @@
+name: Taj
+
+# Looks at the clock, the sun and the moon in Agra, and repaints the README art when the scene has changed.
+# The picture lives alone on the `live` branch (always a single commit), so main's history stays clean.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['taj/**', '.github/workflows/taj.yml']
+  schedule:
+    - cron: '7,37 * * * *'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: taj
+
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: What is it like there now?
+        id: now
+        run: |
+          scene="$(python taj/almanac.py)-$(cat taj/*.py | sha1sum | cut -c1-8)"
+          shown="$(git fetch -q --depth 1 origin live 2>/dev/null && git show FETCH_HEAD:scene.txt || true)"
+          echo "now: $scene / shown: $shown"
+          echo "scene=$scene" >> "$GITHUB_OUTPUT"
+          [ "$scene" = "$shown" ] || echo "changed=1" >> "$GITHUB_OUTPUT"
+      - name: Paint it
+        if: steps.now.outputs.changed
+        env:
+          SCENE: ${{ steps.now.outputs.scene }}
+        run: |
+          pip install -q -r taj/requirements.txt
+          mkdir "$RUNNER_TEMP/live"
+          python taj/taj.py "$RUNNER_TEMP/live/taj.gif"
+          cd "$RUNNER_TEMP/live"
+          echo "$SCENE" > scene.txt
+          git init -q -b live
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$SCENE"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" live
+      - name: Stay awake   # GitHub pauses schedules in repos that are quiet for 60 days
+        if: always()
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/taj.yml/enable"
