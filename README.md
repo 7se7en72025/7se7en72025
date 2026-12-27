@@ -11,14 +11,14 @@ What I worked on over the last 7 days, by language.
 ```txt
 From: 20 December 2026 - To: 27 December 2026
 
-Total: 34 hrs 50 mins
+Total: 33 hrs 14 mins
 
-Markdown     12 hrs 29 mins  █████████░░░░░░░░░░░░░░░░   35.83 %
-Python       6 hrs 36 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.93 %
-C++          2 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
-HTML         1 hr 36 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
-TypeScript   1 hr 35 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 %
-Other        9 hrs 48 mins   ███████░░░░░░░░░░░░░░░░░░   28.13 %
+Markdown     11 hrs 33 mins  ████████▓░░░░░░░░░░░░░░░░   34.76 %
+Python       6 hrs 12 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.66 %
+C++          2 hrs 19 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   06.99 %
+TypeScript   1 hr 42 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   05.12 %
+HTML         1 hr 36 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   04.81 %
+Other        9 hrs 51 mins   ███████▒░░░░░░░░░░░░░░░░░   29.66 %
 ```
 
 <!--END_SECTION:stats-->
