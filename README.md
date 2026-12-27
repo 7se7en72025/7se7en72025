@@ -11,17 +11,17 @@ Time Claude Code and Codex spent working with me over the last 7 days, split by 
 ```txt
 From: 20 December 2026 - To: 27 December 2026
 
-Total: 35 hrs 1 min
+Total: 35 hrs 3 mins
 
-Markdown      12 hrs 35 mins  █████████░░░░░░░░░░░░░░░░   35.96 %
-Python        6 hrs 34 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.73 %
-C++           2 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 %
-TypeScript    1 hr 38 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
-HTML          1 hr 36 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 %
-Other         9 hrs 51 mins   ███████░░░░░░░░░░░░░░░░░░   28.14 %
+Markdown      12 hrs 35 mins  █████████░░░░░░░░░░░░░░░░   35.92 %
+Python        6 hrs 35 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.76 %
+C++           2 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 %
+TypeScript    1 hr 38 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 %
+HTML          1 hr 36 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 %
+Other         9 hrs 52 mins   ███████░░░░░░░░░░░░░░░░░░   28.17 %
 
 Codex         23 hrs 56 mins
-Claude Code   16 hrs 48 mins
+Claude Code   16 hrs 50 mins
 ```
 
 <!--END_SECTION:stats-->
