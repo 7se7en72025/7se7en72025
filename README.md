@@ -4,24 +4,21 @@
 
 ### Weekly stats
 
-Time Claude Code and Codex spent working with me over the last 7 days, split by language. Estimated from the session logs on my PC; time when both ran at once counts once in the total.
+What I worked on over the last 7 days, by language.
 
 <!--START_SECTION:stats-->
 
 ```txt
 From: 20 December 2026 - To: 27 December 2026
 
-Total: 35 hrs 3 mins
+Total: 34 hrs 50 mins
 
-Markdown      12 hrs 35 mins  █████████░░░░░░░░░░░░░░░░   35.92 %
-Python        6 hrs 35 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.76 %
-C++           2 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 %
-TypeScript    1 hr 38 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 %
-HTML          1 hr 36 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 %
-Other         9 hrs 52 mins   ███████░░░░░░░░░░░░░░░░░░   28.17 %
-
-Codex         23 hrs 56 mins
-Claude Code   16 hrs 50 mins
+Markdown     12 hrs 29 mins  █████████░░░░░░░░░░░░░░░░   35.83 %
+Python       6 hrs 36 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.93 %
+C++          2 hrs 46 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
+HTML         1 hr 36 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
+TypeScript   1 hr 35 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 %
+Other        9 hrs 48 mins   ███████░░░░░░░░░░░░░░░░░░   28.13 %
 ```
 
 <!--END_SECTION:stats-->
