@@ -9,16 +9,16 @@ What I worked on over the last 7 days, by language.
 <!--START_SECTION:stats-->
 
 ```txt
-From: 21 December 2026 - To: 28 December 2026
+From: 22 December 2026 - To: 29 December 2026
 
-Total: 33 hrs 10 mins
+Total: 40 hrs 40 mins
 
-Markdown     10 hrs 21 mins  ███████▓░░░░░░░░░░░░░░░░░   31.20 %
-Python       6 hrs 17 mins   ████▓░░░░░░░░░░░░░░░░░░░░   18.94 %
-TypeScript   3 hrs 40 mins   ██▓░░░░░░░░░░░░░░░░░░░░░░   11.03 %
-JavaScript   1 hr 40 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
-C++          1 hr 40 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
-Other        9 hrs 32 mins   ███████▒░░░░░░░░░░░░░░░░░   28.75 %
+Markdown     11 hrs 44 mins  ███████▒░░░░░░░░░░░░░░░░░   28.87 %
+Python       8 hrs 3 mins    █████░░░░░░░░░░░░░░░░░░░░   19.80 %
+TypeScript   5 hrs 42 mins   ███▓░░░░░░░░░░░░░░░░░░░░░   14.00 %
+JavaScript   1 hr 57 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   04.77 %
+JSON         1 hr 44 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 %
+Other        11 hrs 31 mins  ███████░░░░░░░░░░░░░░░░░░   28.30 %
 ```
 
 <!--END_SECTION:stats-->
